@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "202158817706",
+    "project_id": "brew-crew-app-3ac00",
+    "storage_bucket": "brew-crew-app-3ac00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202158817706:android:db379a9cfce1c3f0e3abd3",
+        "android_client_info": {
+          "package_name": "com.example.cofeebrew"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeXWDSok2ltSh4CxOYf11f_tCcbERAANY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
